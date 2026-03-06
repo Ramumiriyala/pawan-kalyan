@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery – Pawan Kalyan</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Override gallery grid to single column */
+    .gallery-grid {
+      display: grid !important;
+      grid-template-columns: 1fr !important;
+      gap: 1.5rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .gallery-wrap {
+      width: 100%;
+    }
+
+    .gallery-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<nav id="navbar">
+  <a href="index.html" class="nav-logo">PK</a>
+  <button class="nav-toggle" aria-label="menu">☰</button>
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="films.html">Films</a></li>
+    <li><a href="politics.html">Politics</a></li>
+    <li><a href="family.html">Family</a></li>
+    <li><a href="wealth.html">Wealth</a></li>
+    <li><a href="gallery.html" class="active">Gallery</a></li>
+    <li><a href="songs.html">Songs</a></li>
+  </ul>
+</nav>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="page-hero-bg"></div>
+  <div class="page-hero-grid"><div class="page-hero-grid-plane"></div></div>
+  <div class="page-hero-content">
+    <div class="page-tag">Gallery of Moments</div>
+    <h1>Pawan Kalyan <span>Gallery</span></h1>
+    <p class="page-hero-sub">Decades of performance, presence, and purpose — in frames.</p>
+  </div>
+</div>
+
+<!-- GALLERY GRID -->
+<div class="section section-alt">
+  <div class="section-tag reveal">OG Series</div>
+  <h2 class="section-title reveal">Icons Never <em>Fade</em></h2>
+  <p class="section-sub reveal">A curated visual journey through the Power Star's legacy.</p>
+
+  <div class="gallery-grid stagger">
+    <div class="gallery-wrap reveal"><img src="gallery/OG001.jpg" alt="Pawan Kalyan 01" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG003.jpg" alt="Pawan Kalyan 03" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG004.jpg" alt="Pawan Kalyan 04" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG005.jpg" alt="Pawan Kalyan 05" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG006.jpg" alt="Pawan Kalyan 06" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG007.jpg" alt="Pawan Kalyan 07" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG008.jpg" alt="Pawan Kalyan 08" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG009.png" alt="Pawan Kalyan 09" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG010.png" alt="Pawan Kalyan 10" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG011.jpg" alt="Pawan Kalyan 11" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG012.jpg" alt="Pawan Kalyan 12" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG013.jpg" alt="Pawan Kalyan 13" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG014.jpg" alt="Pawan Kalyan 14" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG015.jpg" alt="Pawan Kalyan 15" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG018.jpg" alt="Pawan Kalyan 18" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG019.jpg" alt="Pawan Kalyan 19" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG020.jpg" alt="Pawan Kalyan 20" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG021.jpg" alt="Pawan Kalyan 21" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG022.jpg" alt="Pawan Kalyan 22" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG023.jpg" alt="Pawan Kalyan 23" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG024.jpg" alt="Pawan Kalyan 24" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG026.jpg" alt="Pawan Kalyan 26" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG027.jpg" alt="Pawan Kalyan 27" loading="lazy"></div>
+    <div class="gallery-wrap reveal"><img src="gallery/OG031.jpg" alt="Pawan Kalyan 31" loading="lazy"></div>
+  </div>
+</div>
+
+<footer>
+  <div class="footer-logo">Pawan Kalyan</div>
+  <div class="footer-line"></div>
+  <div class="footer-text">© 2026 · Power Star · Jana Sena · AP</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
